@@ -3,7 +3,7 @@ title: Domains
 description: Register, renew and manage sonion domains.
 ---
 
-Domains are free, and you can manage them at `sonion://domains.son` in the browser or with the [CLI](/docs/cli/).
+Domains are free, and you can manage them at `sonion://domains.son` in the browser or with the [CLI](../cli/).
 
 ## `domains.son` site
 

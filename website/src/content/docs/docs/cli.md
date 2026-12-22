@@ -3,7 +3,7 @@ title: CLI
 description: Every sonion command and its options.
 ---
 
-Commands that communicate to a registry accept `--registry <url>`, and if they use `SONION_REGISTRY`, then your [config file](/docs/browser/). They also accept `--insecure-dev`, which turns off certificate checks for local testing.
+Commands that communicate to a registry accept `--registry <url>`, and if they use `SONION_REGISTRY`, then your [config file](../browser/). They also accept `--insecure-dev`, which turns off certificate checks for local testing.
 
 ## Sites
 
@@ -30,11 +30,11 @@ Serves a folder or forwards to your app.
 | `--cert <file>`       | required       | Certificate PEM.                                |
 | `--key <file>`        | required       | Private key PEM.                                |
 | `--addr <ip:port>`    | `0.0.0.0:6767` | Address to listen on.                           |
-| `--proxy <host:port>` |                | Forward requests to [your app](/docs/backend/). |
+| `--proxy <host:port>` |                | Forward requests to [your app](../backend/). |
 
 ### `sonion new <name>`
 
-Creates a [React and Tailwind project](/docs/react/).
+Creates a [React and Tailwind project](../react/).
 
 ### `sonion dev`
 
@@ -96,7 +96,7 @@ Prints a domain's signed record, `--pin-key` is optional.
 
 ### `sonion registry`
 
-Runs [your own registry](/docs/own-registry/).
+Runs [your own registry](../own-registry/).
 
 |       Option       |      Default      |                                                   |
 | ------------------ | ----------------- | ------------------------------------------------- |

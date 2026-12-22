@@ -8,6 +8,6 @@ description: An introduction about the "sonion://" protocol.
 
 ## Where to go next
 
-- Install the browser and CLI from [here](/docs/install/).
-- Host your first site (with help from [here](/docs/host-a-site/)).
+- Install the browser and CLI from [here](install/).
+- Host your first site (with help from [here](host-a-site/)).
 - Checking out other sites by opening `sonion://domains.son/#/sites` in the browser.

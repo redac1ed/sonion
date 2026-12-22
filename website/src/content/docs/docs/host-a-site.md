@@ -3,7 +3,7 @@ title: Host a site
 description: Put a folder of files online at your own sonion domain.
 ---
 
-You need a machine with a public IP address, with port `6767` open and the [CLI](/docs/install/) installed on it.
+You need a machine with a public IP address, with port `6767` open and the [CLI](../install/) installed on it.
 
 ## 1. Create a certificate
 
@@ -58,6 +58,6 @@ Links and `GET` forms work this way. On Windows, images, scripts and `fetch` cal
 - A missing path without a file extension serves your root `index.html`, so single-page apps work.
 - A missing path with an extension returns a `404`. Add `404.html` to your folder to customise it.
 - Files are limited to 10 MB.
-- Static sites accept `GET`, `HEAD` and `OPTIONS`. For anything else, [run a backend](/docs/backend/).
+- Static sites accept `GET`, `HEAD` and `OPTIONS`. For anything else, [run a backend](../backend/).
 
-You can also register and manage domains on the `domains.son` using its own [API](/docs/domains/) instead of the CLI.
+You can also register and manage domains on the `domains.son` using its own [API](../domains/) instead of the CLI.

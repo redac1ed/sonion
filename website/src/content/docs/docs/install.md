@@ -5,7 +5,7 @@ description: Install the Browser and CLI.
 
 ## Browser
 
-Download your build from the [downloads page](/), unzip it and open the app.
+Download your build from the [downloads page](../../), unzip it and open the app.
 
 - **Windows:** You may see a warning along the lines of "malware detected", because the app isn't signed by a paid certificate. For this, choose **More info** and select **Run anyway**.
 

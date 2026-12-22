@@ -2,7 +2,8 @@ import {defineConfig} from "astro/config";
 import starlight from "@astrojs/starlight";
 
 export default defineConfig({
-    site: "https://sonion.redac.me",
+    site: "https://redac1ed.github.io",
+    base: "/sonion/",
     integrations: [
         starlight({
             title: "sonion",

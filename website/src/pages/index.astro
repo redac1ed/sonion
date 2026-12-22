@@ -21,7 +21,7 @@ const installers = [
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Download sonion</title>
         <meta name="description" content="Download the sonion browser and CLI.">
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+        <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml">
         <style>
             :root {
                 color-scheme: dark;
@@ -201,7 +201,7 @@ const installers = [
     </head>
     <body>
         <header>
-            <a href="/docs/">Docs</a>
+            <a href={`${import.meta.env.BASE_URL}docs/`}>Docs</a>
             <a href="https://github.com/redac1ed/sonion">GitHub</a>
         </header>
         <main>
@@ -226,7 +226,7 @@ const installers = [
                     </svg>
                 </a>
             ))}
-            <p class="note">Unzip it and open the app. Your computer may warn you since the app isn't signed by a paid certificate. <br> <br> Linux also needs WebKitGTK: <span class="links"><a href="/docs/install/">see the install guide</a></span>.</p>
+            <p class="note">Unzip it and open the app. Your computer may warn you since the app isn't signed by a paid certificate. <br> <br> Linux also needs WebKitGTK: <span class="links"><a href={`${import.meta.env.BASE_URL}docs/install/`}>see the install guide</a></span>.</p>
 
             <h2>Command line</h2>
             

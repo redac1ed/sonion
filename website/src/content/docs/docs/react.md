@@ -19,11 +19,11 @@ sonion dev --root my-app --cert certs/cert.pem --key certs/key.pem
 
 Without Bun, `.jsx` and `.tsx` files are compiled per request, and npm packages like React can not be imported, so install Bun for this template.
 
-The certificate is self-signed, so tick **Allow self-signed certs** in the [browser settings](/docs/browser/) to open `sonion://localhost`. Turn it back off when you are done.
+The certificate is self-signed, so tick **Allow self-signed certs** in the [browser settings](../browser/) to open `sonion://localhost`. Turn it back off when you are done.
 
 ## Going live
 
-`sonion dev` is for your own machine. To publish, copy your project to your server and [serve it](/docs/host-a-site/) with `sonion serve`, including the built `dist/` folder.
+`sonion dev` is for your own machine. To publish, copy your project to your server and [serve it](../host-a-site/) with `sonion serve`, including the built `dist/` folder.
 
 ```sh
 sonion serve --root my-app --cert certs/cert.pem --key certs/key.pem

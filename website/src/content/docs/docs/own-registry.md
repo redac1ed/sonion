@@ -19,7 +19,7 @@ Clients need to trust its certificate, so use a real certificate on a hostname. 
 sonion register --registry sonion://registry.example.com:6767 --username you --password "something long"
 ```
 
-In the [browser settings](/docs/browser/), set `registry` to the same address and `pin_key` to the registry's public key:
+In the [browser settings](../browser/), set `registry` to the same address and `pin_key` to the registry's public key:
 
 ```sh
 sonion fetch sonion://<your-ip>:6767/v1/key --insecure-dev
