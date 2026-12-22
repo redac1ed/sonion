@@ -1,10 +1,14 @@
-![image](https://cdn.hackclub.com/01a0b9e8-7d95-768f-a588-8b9ffa4ef518/journal-1789825415608.png)
+![image](https://embassy.hackclub.com/api/images/thumbnails/cmw57qer6007q01ckfsdc39f8/319a142bba42479b9951448780930ab2.webp)
 
 # sonion
 
 A recreation of the World Wide Web (WWW), with its own protocol (`sonion://`), domains (TLDs like `.son`, `.rizz` etc.), server, registry and browser to tie it all together. 
 
 Inspired by [gurted.com](https://gurted.com).
+
+> [!IMPORTANT]
+> The server running this has been shut down due to compute limitations. If you're interested in the project, feel free to host the server and connect to it by changing the server URL in the browser and CLI. Refer to the docs for more information.
+
 
 ## Features
 
@@ -40,7 +44,8 @@ Go over to the [latest release page](https://github.com/redac1ed/sonion/releases
 
 Just unzip the download and open the respective build.
 
-Note: The Linux build needs WebKitGTK, install by `sudo apt install libwebkit2gtk-4.1-0`. Also, the Linux and Mac builds are **EXPERIMENTAL**, and may have bugs in them.
+> [!NOTE]
+> The Linux build needs WebKitGTK, install by `sudo apt install libwebkit2gtk-4.1-0`. Also, the Linux and Mac builds are **EXPERIMENTAL**, and may have bugs in them.
 
 ## Host A Site
 
@@ -57,11 +62,12 @@ sonion put-domain yourdomain.son --api-key <key> --endpoints <your ip>:6767 --ce
 
 After that, navigate to `sonion://yourdomain.son`.
 
-Note: for a backend (e.g. an API, forum), run it on localhost and add `--proxy 127.0.0.1:3000` to `serve`.
+>[!NOTE]
+> For a backend (e.g. an API, forum), run it on localhost and add `--proxy 127.0.0.1:3000` to `serve`.
 
 ## Documentation
 
-For more information about how to run your site, check out the [docs](https://sonion.redac.me/docs).
+For more information about how to run your site, check out the [docs](https://redac1ed.github.io/sonion/docs).
 
 ## License
 
